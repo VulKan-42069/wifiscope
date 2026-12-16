@@ -1,0 +1,11 @@
+Scanning on MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card ...
+Results note: Forced netsh fallback: netsh fallback data: basic OS-cached fields only (no IEs, no forced fresh scan).
+Scan finished in 2.7 s · 4 networks
+  # SSID                     BSSID             SIGNAL         BAND     CH   WIDTH PHY       SECURITY                    
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  1   <Hidden>               D6:01:68:F0:00:A0 -51 dBm 99%    5 GHz    36       - 802.11ax  WPA2-Personal · CCMP        
+  2   HN                     D4:01:68:00:00:A0 -51 dBm 99%    2.4 GHz  10       - 802.11ax  WPA3-Personal · CCMP        
+  3 ● HN-5G                  D4:01:68:00:00:A8 -51 dBm 99%    5 GHz    36       - 802.11ax  WPA3-Personal · CCMP        
+  4   DIRECT-00-HP Ink Ta... 38:CA:84:00:00:15 -59 dBm 82%    2.4 GHz  10       - 802.11n   WPA2-Personal · CCMP        
+
+  4 networks · sorted by signal strength · use "show <#>" for full details

@@ -1,0 +1,8 @@
+
+WIRELESS INTERFACES ────────────────────────────────────────
+> [1] MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card · Managed · Connected
+      description    MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card
+      hardware       00000000-0000-4000-8000-000000000001
+      connection     connected to "HN-5G" via D4:01:68:00:00:A8 · 1201.0 / 1201.0 Mbps · signal 95% · channel 36
+      supported PHY  802.11b, 802.11a, 802.11g, 802.11n, 802.11ac, 802.11ax
+  Use "interface <n|name>" to select one.

@@ -1,0 +1,59 @@
+
+Usage
+  wifiscope [global options] [command [arguments]]
+  With no command an interactive shell starts (auto-scans when stdin is a terminal).
+
+Global options
+  -i, --interface <n|name>   Select a wireless interface (1-based index or name)
+      --json                 JSON on stdout (status messages go to stderr)
+      --no-color             Disable ANSI colors
+      --color                Force ANSI colors even when stdout is not a terminal
+      --ascii                ASCII borders instead of Unicode box drawing
+  -h, --help                 Show this help
+  -v, --version              Show the version
+
+Commands
+  scan                       Trigger a fresh scan and show the network table
+  list                       Show the current cached results
+  show <n> [--raw]           Full details for network n (--raw dumps every IE byte)
+  interfaces                 List wireless interfaces
+  interface <n|name>         Select the interface for subsequent commands
+  monitor [options]          Passive monitor-mode capture (no injection)
+  watch [seconds]            Clear the screen and rescan periodically (default 5 s)
+  export <file>              Export results: .json (everything) or .csv (summary)
+  clear                      Clear the screen
+  help, quit, exit
+
+Monitor options
+  -t, --time <seconds>       Capture duration (default 30; 0 = until Ctrl+C)
+  -c, --channel <n>          Lock to one channel (use --band to disambiguate 2.4/5/6 GHz)
+      --freq <MHz>           Lock to one frequency in MHz
+      --hop                  Hop channels (default when no channel/freq is given)
+      --band <2.4|5|6|all>   Bands for hopping (default: all)
+      --device <name>        Windows/Npcap capture device (rarely needed)
+
+Notes
+  * Linux: active scans and monitor mode require root (CAP_NET_ADMIN).
+    Monitor mode uses nl80211 + AF_PACKET directly and restores the interface afterwards.
+  * Windows: scans use the Native Wifi API. Windows 11 24H2 gates that API behind
+    the Location service; if Windows denies access WiFiScope falls back to
+    'netsh wlan' data (basic fields, no raw IEs). Set WIFISCOPE_FORCE_NETSH=1 to
+    force the fallback. Monitor mode is optional and uses Npcap (installed with
+    raw 802.11 support); it captures the current monitor channel.
+    Use Npcap's WlanHelper.exe to change channels on Windows.
+  * Monitor mode is passive: it never injects frames, cracks keys or decrypts traffic.
+  * 'show' and 'export' work on the results of the current session.
+
+Examples
+  wifiscope scan
+  wifiscope --json scan > survey.json
+  wifiscope --interface 1 scan
+  wifiscope monitor --time 60 --band 5
+  wifiscope --help
+
+Interactive session:
+  wifiscope
+  wifiscope> scan
+  wifiscope> show 3 --raw
+  wifiscope> monitor --time 30
+  wifiscope> export survey.json

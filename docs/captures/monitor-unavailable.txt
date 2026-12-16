@@ -1,0 +1,1 @@
+Monitor mode unavailable: Npcap is not installed (wpcap.dll was not found). Install Npcap with "Support raw 802.11 traffic (and monitor mode) for wireless adapters" enabled.

@@ -1,0 +1,9 @@
+Scanning on MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card ...
+Scan finished in 2.8 s · 3 networks
+  # SSID                     BSSID             SIGNAL         BAND     CH   WIDTH PHY       SECURITY                    
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  1   HN                     D4:01:68:00:00:A0 -33 dBm 99%    2.4 GHz  10      40 802.11ax  WPA2/WPA3-Personal          
+  2 ● HN-5G                  D4:01:68:00:00:A8 -33 dBm 95%    5 GHz    36      80 802.11ax  WPA2/WPA3-Personal          
+  3   DIRECT-00-HP Ink Ta... 38:CA:84:00:00:15 -53 dBm 86%    2.4 GHz  10      20 802.11n   WPA2-Personal               
+
+  3 networks · sorted by signal strength · use "show <#>" for full details

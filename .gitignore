@@ -1,0 +1,22 @@
+# Build output and compiled binaries (attach binaries to a GitHub Release instead)
+build/
+dist/
+out/
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Unmasked originals: kept locally only, they contain real router/network identifiers
+_unmasked_original/
+docs/report.docx
+docs/report.pdf
+docs/toc_pages.json
+
+# Editor / OS clutter
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

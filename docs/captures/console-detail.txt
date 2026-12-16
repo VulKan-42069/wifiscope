@@ -1,0 +1,143 @@
+
+WiFiScope 1.0.0  ·  Windows Native Wifi (wlanapi)
+Interface 1/1: MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card [Connected] · Managed
+  connected to "HN-5G" via D4:01:68:00:00:A8 · 1201.0 / 1201.0 Mbps · signal 95%
+  channel 36
+Type "help" for commands.
+
+Scanning on MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card ...
+Scan finished in 2.8 s · 4 networks
+  # SSID                     BSSID             SIGNAL         BAND     CH   WIDTH PHY       SECURITY                    
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  1   <Hidden>               D6:01:68:F0:00:A0 -33 dBm 99%    5 GHz    36      80 802.11ax  WPA2-Personal               
+  2   HN                     D4:01:68:00:00:A0 -33 dBm 99%    2.4 GHz  10      40 802.11ax  WPA2/WPA3-Personal          
+  3 ● HN-5G                  D4:01:68:00:00:A8 -34 dBm 95%    5 GHz    36      80 802.11ax  WPA2/WPA3-Personal          
+  4   DIRECT-00-HP Ink Ta... 38:CA:84:00:00:15 -80 dBm 45%    2.4 GHz  10      20 802.11n   WPA2-Personal               
+
+  4 networks · sorted by signal strength · use "show <#>" for full details
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ #3  HN-5G  │  D4:01:68:00:00:A8  │  
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+IDENTITY & RADIO ───────────────────────────────────────────────────────────────────────────────────────────────────────
+  SSID                  HN-5G
+  BSSID                 D4:01:68:00:00:A8
+  BSS type              Infrastructure
+  PHY                   802.11ax (Wi-Fi 6)
+  Radio                 5 GHz · channel 36 · 80 MHz · center 5210 MHz
+  Frequency             5180 MHz
+  Beacon interval       100 TU (102.4 ms)
+  TSF                   88873267284
+  Last seen             OS scan 18 ms ago
+  Source                active scan
+  OS status             connectable · currently connected
+
+SIGNAL ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                -34 dBm · 95% · driver link quality 95
+
+SECURITY ───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Summary               WPA2/WPA3-Personal · CCMP-128 · PMF capable · WPS
+  PMF                   capable
+  RSN group cipher      CCMP-128 [00:0F:AC:4]
+  RSN pairwise          CCMP-128 [00:0F:AC:4]
+  RSN AKM suites        PSK [00:0F:AC:2], SAE [00:0F:AC:8]
+  RSN capabilities      0x0080 · PTKSA replay 0, GTKSA replay 0, MFP capable
+  Mgmt group cipher     BIP-CMAC-128 [00:0F:AC:6]
+  WPS                   WPS 1.0 · state: Configured · AP setup unlocked · methods: Virtual Display, PushButton, Label,
+                        Keypad · device: "RalinkAPS_8" · vendor: "Ralink Technology, Corp." · model: "Ralink Wireless
+                        Access Point (RT2860)" · serial: 12345678 · UUID-E: BC329E00-1DD8-11B2-8601-D401680000A0 ·
+                        device type: category 6, OUI 00:50:F2, subcategory 1 · RF bands 0x02
+  WMM                   parameter element, QoS info 0x01
+  OS reported           WPA3-Personal · CCMP-128 · security enabled
+
+CAPABILITIES ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Capability info       0x1111 · ESS, Privacy, Spectrum Management, Radio Measurement
+
+RATES ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Supported             6, 9, 12, 18, 24, 36, 48, 54 Mbps
+  Basic                 6, 12, 24 Mbps
+  Max supported         54 Mbps
+  OS driver rate set    6, 9, 12, 18, 24, 36, 48, 54 Mbps
+  OS basic rates        6, 12, 24 Mbps
+
+802.11n / ac / ax CAPABILITIES ─────────────────────────────────────────────────────────────────────────────────────────
+  HT capabilities       LDPC, 20/40 MHz, SGI 20 MHz, SGI 40 MHz, TX STBC, RX STBC 1, Max A-MSDU 7935, 2 RX streams, MCS
+                        0-15, A-MPDU max exp 3
+  HT operation          primary channel 36, secondary channel above, channel width 40 MHz
+  VHT capabilities      max MPDU 7991, 160 MHz, RX LDPC, SGI 80 MHz, SGI 160 MHz, TX STBC, RX STBC 1, RX 2 streams MCS
+                        0-9, TX 2 streams MCS 0-9
+  VHT operation         channel width 80 MHz, segment 0 center 5210 MHz, basic MCS map 0xFFFC
+  HE capabilities       HE MAC capabilities 0x0500081A4410 · HE PHY capabilities 0x0C200E120000A0C0110C00 · HE-MCS/NSS
+                        FA FF FA FF FA FF FA FF ... (+7 bytes)
+  HE operation          default PE 4, TWT not required, TXOP RTS threshold 1023, BSS color 0 (disabled), basic
+                        HE-MCS/NSS 0xFFFC
+
+BSS LOAD ───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Stations              8
+  Channel utilization   7 / 255 (about 3%)
+  Available capacity    31250 (of 65536)
+
+COUNTRY ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Country code          MY
+  Environment           indoor/outdoor
+  Channels              start 36, 8 channels @ 30 dBm, start 149, 5 channels @ 30 dBm
+
+ADDITIONAL ELEMENTS ────────────────────────────────────────────────────────────────────────────────────────────────────
+  Extended caps         11 bytes: 00 00 08 80 00 00 00 40 00 40 00
+  RM enabled caps       5 bytes: 02 00 01 00 00
+  RSNXE                 1 bytes: 20
+  Power constraint      0 dB
+
+INFORMATION ELEMENTS (29) ──────────────────────────────────────────────────────────────────────────────────────────────
+   ID  Ext   Len  Name                        Summary
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    0    -     5  SSID                        HN-5G
+    1    -     8  Supported Rates             6*, 9, 12*, 18, 24*, 36, 48, 54 Mbps (* = basic)
+    3    -     1  DS Parameter Set            Channel 36
+    5    -     4  TIM                         DTIM period 1, count 0, bitmap 0x03
+    7    -    10  Country                     MY, indoor/outdoor · start 36, 8 channels @ 30 dBm · start 149, 5
+                                              channels @ 30 dBm
+   32    -     1  Power Constraint            0 dB constraint
+   35    -     2  TPC Report                  16 00
+  195    -     5  Element 195                 13 2F 2F 2F 2F
+   70    -     5  RM Enabled Capabilities     5 byte(s): 02 00 01 00 00
+   51    -     3  AP Channel Report           81 32 72
+   48    -    30  RSN                         WPA2/WPA3-Personal · CCMP-128 · PMF capable
+  221    -    49  Vendor Specific             WPS 1.0 · state: Configured · AP setup unlocked · UUID-E:
+                                              BC329E00-1DD8-11B2-8601-D401680000A0 · RF bands 0x02
+   11    -     5  BSS Load                    stations 8, utilization 7/255 (~3%), available capacity 31250
+   45    -    26  HT Capabilities             LDPC, 20/40 MHz, SGI 20 MHz, SGI 40 MHz, TX STBC, RX STBC 1, Max A-MSDU
+                                              7935, 2 RX streams, MCS 0-15, A-MPDU max exp 3
+   61    -    22  HT Operation                primary channel 36, secondary channel above, channel width 40 MHz
+  191    -    12  VHT Capabilities            max MPDU 7991, 160 MHz, RX LDPC, SGI 80 MHz, SGI 160 MHz, TX STBC, RX
+                                              STBC 1, RX 2 streams MCS 0-9, TX 2 streams MCS 0-9
+  192    -     5  VHT Operation               channel width 80 MHz, segment 0 center 5210 MHz, basic MCS map 0xFFFC
+  127    -    11  Extended Capabilities       11 byte(s): 00 00 08 80 00 00 00 40 00 40 00
+  221    -    24  Vendor Specific             WMM parameter element, QoS info 0x01, reserved 0x01
+  255   35    32  Extension: HE Capabilities  HE MAC capabilities 0x0500081A4410 · HE PHY capabilities
+                                              0x0C200E120000A0C0110C00 · HE-MCS/NSS FA FF FA FF FA FF FA FF ... (+7
+                                              bytes)
+  255   36     6  Extension: HE Operation     default PE 4, TWT not required, TXOP RTS threshold 1023, BSS color 0
+                                              (disabled), basic HE-MCS/NSS 0xFFFC
+  255   39     1  Extension (id 39)           1 byte(s): 03
+  255   38    13  Extension (id 38)           13 byte(s): 00 00 FF FF 20 FF FF 40 FF FF 60 FF FF
+  221    -     7  Vendor Specific             OUI 57:52:49, type 0, 00 00 00
+  221    -    33  Vendor Specific             OUI 00:0C:E7, type 0, 00 00 00 BF 0C B1 01 C0 33 2A FF 92 04 2A FF 92 04
+                                              C0 05 00 00 00 2A FF ... (+5 bytes)
+  221    -    31  Vendor Specific             OUI 00:0C:E7, type 0, 01 00 00 00 00 00 01 27 10 00 00 00 00 00 00 00 00
+                                              00 00 00 00 00 00 00 ... (+3 bytes)
+  240    -     2  Element 240                 00 00
+  244    -     1  RSN Extension (RSNXE)       1 byte(s): 20
+  221    -   169  Vendor Specific             WPS 1.0 · state: Configured · AP setup unlocked · methods: Virtual
+                                              Display, PushButton, Label, Keypad · device: "RalinkAPS_8" · vendor:
+                                              "Ralink Technology, Corp." · model: "Ralink Wireless Access Point
+                                              (RT2860)" · serial: 12345678 · UUID-E:
+                                              BC329E00-1DD8-11B2-8601-D401680000A0 · device type: category 6, OUI
+                                              00:50:F2, subcategory 1 · RF bands 0x02
+  Use "show 3 --raw" to dump the full hexadecimal IE blob.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+

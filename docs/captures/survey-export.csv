@@ -1,0 +1,6 @@
+ssid,bssid,vendor,phy,band_ghz,channel,width_mhz,center_freq_mhz,rssi_dbm,signal_percent,security_class,security_summary,pmf_required,pmf_capable,wps,connected,has_profile,source,beacons_seen,probe_responses_seen,clients_seen
+<Hidden>,D6:01:68:F0:00:A0,Locally administered,802.11ax,5,36,80,5210,-33,99,WPA2-Personal,WPA2-Personal · CCMP-128,false,false,false,false,false,scan,0,0,0
+HN,D4:01:68:00:00:A0,,802.11ax,2,10,40,2447,-33,99,WPA2/WPA3-Personal,WPA2/WPA3-Personal · CCMP-128 · PMF capable · WPS,false,true,true,false,false,scan,0,0,0
+HN-5G,D4:01:68:00:00:A8,,802.11ax,5,36,80,5210,-33,95,WPA2/WPA3-Personal,WPA2/WPA3-Personal · CCMP-128 · PMF capable · WPS,false,true,true,true,false,scan,0,0,0
+DIRECT-00-HP Ink Tank Wireless,38:CA:84:00:00:15,HP Inc.,802.11n,2,10,20,2457,-51,87,WPA2-Personal,WPA2-Personal · CCMP-128 · WPS,false,false,true,false,false,scan,0,0,0
+MobileAP_00000,24:E4:CE:00:00:15,"Kaon Group Co., Ltd.",802.11n,2,7,40,2432,-89,18,WPA2-Personal,WPA2-Personal · CCMP-128 · WPS,false,false,true,false,false,scan,0,0,0
